@@ -10,60 +10,81 @@ Compiling, eventually
 
 ### `Tech Stack`
 
-<img src="https://skillicons.dev/icons?i=java,py,c,kotlin,ts,js,html,css,react,spring,express,sqlite,postgres,godot,arduino,raspberrypi&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,py,c,kotlin,ts,js,html,css,react,spring,express,sqlite,postgres,godot,arduino,raspberrypi&theme=dark&perline=16" />
 
 ### `AI Engineering Stack`
 
 **Models & Frameworks**
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" />
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" height="48" />
+  <img src="icons/claude-api.svg" width="48" height="48" alt="Claude API" title="Claude API" />
+  <img src="icons/claude-code.svg" width="48" height="48" alt="Claude Code" title="Claude Code" />
+  <img src="icons/langchain.svg" width="48" height="48" alt="LangChain" title="LangChain" />
+</p>
 
-![Claude API](https://img.shields.io/badge/Claude_API-191919?style=for-the-badge&logo=anthropic&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+<sub>PyTorch · TensorFlow · scikit-learn · Claude API · Claude Code · LangChain</sub>
 
 **Agents**
 
-![AI Agents](https://img.shields.io/badge/AI_Agents-6E56CF?style=for-the-badge)
-![MCP Servers](https://img.shields.io/badge/MCP_Servers-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
-![Tool Use](https://img.shields.io/badge/Tool_Use-6E56CF?style=for-the-badge)
-![Browser Agents](https://img.shields.io/badge/Browser_Agents-6E56CF?style=for-the-badge)
-![Human in the Loop](https://img.shields.io/badge/Human_in_the_Loop-6E56CF?style=for-the-badge)
+<p>
+  <img src="icons/ai-agents.svg" width="48" height="48" alt="AI Agents" title="AI Agents" />
+  <img src="icons/mcp.svg" width="48" height="48" alt="MCP Servers" title="MCP Servers" />
+  <img src="icons/tool-use.svg" width="48" height="48" alt="Tool Use" title="Tool Use" />
+  <img src="icons/browser-agents.svg" width="48" height="48" alt="Browser Agents" title="Browser Agents" />
+  <img src="icons/human-in-the-loop.svg" width="48" height="48" alt="Human in the Loop" title="Human in the Loop" />
+</p>
+
+<sub>AI Agents · MCP Servers · Tool Use · Browser Agents · Human in the Loop</sub>
 
 **RAG & Context**
 
-![RAG](https://img.shields.io/badge/RAG-0EA5E9?style=for-the-badge)
-![Embeddings](https://img.shields.io/badge/Embeddings-0EA5E9?style=for-the-badge)
-![Vector Search](https://img.shields.io/badge/Vector_Search-0EA5E9?style=for-the-badge)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-0EA5E9?style=for-the-badge)
-![Structured Outputs](https://img.shields.io/badge/Structured_Outputs-0EA5E9?style=for-the-badge)
+<p>
+  <img src="icons/rag.svg" width="48" height="48" alt="RAG" title="RAG" />
+  <img src="icons/embeddings.svg" width="48" height="48" alt="Embeddings" title="Embeddings" />
+  <img src="icons/vector-search.svg" width="48" height="48" alt="Vector Search" title="Vector Search" />
+  <img src="icons/prompt-engineering.svg" width="48" height="48" alt="Prompt Engineering" title="Prompt Engineering" />
+  <img src="icons/structured-outputs.svg" width="48" height="48" alt="Structured Outputs" title="Structured Outputs" />
+</p>
+
+<sub>RAG · Embeddings · Vector Search · Prompt Engineering · Structured Outputs</sub>
 
 **Quality & Safety**
 
-![Evals](https://img.shields.io/badge/Evals-10B981?style=for-the-badge)
-![Guardrails](https://img.shields.io/badge/Guardrails-10B981?style=for-the-badge)
-![Prompt Injection Defense](https://img.shields.io/badge/Prompt_Injection_Defense-10B981?style=for-the-badge)
-![AI Test Generation](https://img.shields.io/badge/AI_Test_Generation-10B981?style=for-the-badge)
+<p>
+  <img src="icons/evals.svg" width="48" height="48" alt="Evals" title="Evals" />
+  <img src="icons/guardrails.svg" width="48" height="48" alt="Guardrails" title="Guardrails" />
+  <img src="icons/prompt-injection-defense.svg" width="48" height="48" alt="Prompt Injection Defense" title="Prompt Injection Defense" />
+  <img src="icons/ai-test-generation.svg" width="48" height="48" alt="AI Test Generation" title="AI Test Generation" />
+</p>
+
+<sub>Evals · Guardrails · Prompt Injection Defense · AI Test Generation</sub>
 
 **Currently Learning**
 
-![LangGraph](https://img.shields.io/badge/LangGraph-3F3F46?style=for-the-badge)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-3F3F46?style=for-the-badge&logo=huggingface&logoColor=white)
-![Fine-tuning](https://img.shields.io/badge/Fine--tuning-3F3F46?style=for-the-badge)
-![LLM Observability](https://img.shields.io/badge/LLM_Observability-3F3F46?style=for-the-badge)
+<p>
+  <img src="icons/langgraph.svg" width="48" height="48" alt="LangGraph" title="LangGraph" />
+  <img src="icons/huggingface.svg" width="48" height="48" alt="Hugging Face" title="Hugging Face" />
+  <img src="icons/fine-tuning.svg" width="48" height="48" alt="Fine-tuning" title="Fine-tuning" />
+  <img src="icons/llm-observability.svg" width="48" height="48" alt="LLM Observability" title="LLM Observability" />
+</p>
+
+<sub>LangGraph · Hugging Face · Fine-tuning · LLM Observability</sub>
 
 ### `Tools`
 
-<img src="https://skillicons.dev/icons?i=git,github,gitlab,githubactions,docker,aws,linux,bash,idea,latex,figma,blender,notion&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,githubactions,docker,aws,linux,bash,idea,latex,figma,blender,notion&theme=dark" height="48" />
 
-![Lovable](https://img.shields.io/badge/Lovable-FF4F81?style=for-the-badge)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge)
-![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-![Linear](https://img.shields.io/badge/Linear-5E6AD2?style=for-the-badge&logo=linear&logoColor=white)
-![PostHog](https://img.shields.io/badge/PostHog-1D1F27?style=for-the-badge&logo=posthog&logoColor=white)
-![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=for-the-badge&logo=tailscale&logoColor=white)
+<p>
+  <img src="icons/lovable.svg" width="48" height="48" alt="Lovable" title="Lovable" />
+  <img src="icons/canva.svg" width="48" height="48" alt="Canva" title="Canva" />
+  <img src="icons/slack.svg" width="48" height="48" alt="Slack" title="Slack" />
+  <img src="icons/playwright.svg" width="48" height="48" alt="Playwright" title="Playwright" />
+  <img src="icons/pytest.svg" width="48" height="48" alt="Pytest" title="Pytest" />
+  <img src="icons/linear.svg" width="48" height="48" alt="Linear" title="Linear" />
+  <img src="icons/posthog.svg" width="48" height="48" alt="PostHog" title="PostHog" />
+  <img src="icons/tailscale.svg" width="48" height="48" alt="Tailscale" title="Tailscale" />
+</p>
 
 <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shehan121/Shehan121/output/pacman-contribution-graph-dark.svg">
