@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="cat.gif" width="100%" alt="ASCII art of a tabby cat that blinks, looks around and sniffs" />
+  <img src="coding-cat.gif" width="100%" alt="ASCII art of an orange cat with headphones, coding at night" />
 </p>
