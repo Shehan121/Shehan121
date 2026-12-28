@@ -1,8 +1,5 @@
 
 
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1200&color=C9C9C9&center=true&vCenter=true&width=650&lines=%7B+AI+engineering+%7D;%7B+building+AI+agents+%7D;%7B+backend+%2B+security+%E2%86%92+AI+%7D" alt="Typing SVG" />
-</p>
 
 ---
 
@@ -15,11 +12,6 @@ Compiling, eventually
 
 <img src="https://skillicons.dev/icons?i=java,py,c,html,css,pytorch,docker,gitlab,godot,kotlin,react,spring,arduino,raspberrypi,latex,linux,sqlite,express,git,idea,ts,tensorflow,sklearn,figma,canva&theme=dark" />
 
-### `GitHub Stats`
-
-<p align="center">
-<img src="./profile/streak.svg" width="48%" />
-</p>
 
 
 <picture>
