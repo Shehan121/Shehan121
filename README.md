@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="butterfly.gif" width="100%" alt="ASCII art of a white butterfly slowly moving its wings on red flowers" />
+  <img src="cat.gif" width="100%" alt="ASCII art of a tabby cat that blinks, looks around and sniffs" />
 </p>
